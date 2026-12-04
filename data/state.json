@@ -1,10 +1,6 @@
 {
   "version": 1,
   "events": [],
-  "health": {
-    "edf": {
-      "failing_since": "2026-12-04T08:49:28Z"
-    }
-  },
+  "health": {},
   "missing_prices_warned": "2026-11-12"
 }
