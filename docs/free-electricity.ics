@@ -9,4 +9,19 @@ X-WR-CALDESC:EDF free electricity windows: confirmed from EDF's prices\, te
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:2d02463631d036d7@free-power-alerts
+DTSTAMP:20261210T214359Z
+LAST-MODIFIED:20261210T214359Z
+SEQUENCE:0
+DTSTART:20261213T040000Z
+DTEND:20261213T080000Z
+SUMMARY:⚡ Possible free electricity (95%)
+DESCRIPTION:Forecast only (peak chance 95%). This updates as the forecast c
+ hanges\, and becomes confirmed or disappears once EDF publish their prices
+  (usually around midday the day before). https://powerperkspredictor.app
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://powerperkspredictor.app
+END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,21 @@
 {
   "version": 1,
-  "events": [],
+  "events": [
+    {
+      "uid": "2d02463631d036d7",
+      "status": "possible",
+      "source": "forecast",
+      "start": "2026-12-13T04:00:00Z",
+      "end": "2026-12-13T08:00:00Z",
+      "peak": 0.95,
+      "created": "2026-12-10T21:43:59Z",
+      "updated": "2026-12-10T21:43:59Z",
+      "sequence": 0,
+      "notified": [
+        "heads_up"
+      ]
+    }
+  ],
   "health": {},
   "missing_prices_warned": "2026-12-06"
 }
