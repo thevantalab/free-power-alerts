@@ -6,11 +6,11 @@
       "status": "possible",
       "source": "forecast",
       "start": "2026-12-25T23:00:00Z",
-      "end": "2026-12-26T10:00:00Z",
-      "peak": 0.99,
+      "end": "2026-12-26T14:00:00Z",
+      "peak": 0.98,
       "created": "2026-12-22T01:08:34Z",
-      "updated": "2026-12-22T16:24:38Z",
-      "sequence": 2,
+      "updated": "2026-12-22T21:46:17Z",
+      "sequence": 3,
       "notified": [
         "heads_up"
       ]
