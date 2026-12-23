@@ -24,4 +24,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://powerperkspredictor.app
 END:VEVENT
+BEGIN:VEVENT
+UID:8a000568e492573e@free-power-alerts
+DTSTAMP:20261223T015432Z
+LAST-MODIFIED:20261223T015432Z
+SEQUENCE:0
+DTSTART:20261226T220000Z
+DTEND:20261227T100000Z
+SUMMARY:⚡ Possible free electricity (96%)
+DESCRIPTION:Forecast only (peak chance 96%). This updates as the forecast c
+ hanges\, and becomes confirmed or disappears once EDF publish their prices
+  (usually around midday the day before). https://powerperkspredictor.app
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://powerperkspredictor.app
+END:VEVENT
 END:VCALENDAR

@@ -14,6 +14,20 @@
       "notified": [
         "heads_up"
       ]
+    },
+    {
+      "uid": "8a000568e492573e",
+      "status": "possible",
+      "source": "forecast",
+      "start": "2026-12-26T22:00:00Z",
+      "end": "2026-12-27T10:00:00Z",
+      "peak": 0.96,
+      "created": "2026-12-23T01:54:32Z",
+      "updated": "2026-12-23T01:54:32Z",
+      "sequence": 0,
+      "notified": [
+        "heads_up"
+      ]
     }
   ],
   "health": {},
