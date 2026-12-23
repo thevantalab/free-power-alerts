@@ -19,12 +19,12 @@
       "uid": "8a000568e492573e",
       "status": "possible",
       "source": "forecast",
-      "start": "2026-12-26T23:00:00Z",
+      "start": "2026-12-26T22:00:00Z",
       "end": "2026-12-27T16:00:00Z",
-      "peak": 0.86,
+      "peak": 0.85,
       "created": "2026-12-23T01:54:32Z",
-      "updated": "2026-12-23T16:11:27Z",
-      "sequence": 4,
+      "updated": "2026-12-23T21:45:39Z",
+      "sequence": 6,
       "notified": [
         "heads_up"
       ]
