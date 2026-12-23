@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:294f57479685d99d@free-power-alerts
-DTSTAMP:20261222T214617Z
-LAST-MODIFIED:20261222T214617Z
-SEQUENCE:3
+DTSTAMP:20261223T080850Z
+LAST-MODIFIED:20261223T080850Z
+SEQUENCE:4
 DTSTART:20261225T230000Z
-DTEND:20261226T140000Z
+DTEND:20261226T110000Z
 SUMMARY:⚡ Possible free electricity (98%)
 DESCRIPTION:Forecast only (peak chance 98%). This updates as the forecast c
  hanges\, and becomes confirmed or disappears once EDF publish their prices
@@ -26,13 +26,13 @@ URL:https://powerperkspredictor.app
 END:VEVENT
 BEGIN:VEVENT
 UID:8a000568e492573e@free-power-alerts
-DTSTAMP:20261223T015432Z
-LAST-MODIFIED:20261223T015432Z
-SEQUENCE:0
-DTSTART:20261226T220000Z
+DTSTAMP:20261223T080850Z
+LAST-MODIFIED:20261223T080850Z
+SEQUENCE:1
+DTSTART:20261226T230000Z
 DTEND:20261227T100000Z
-SUMMARY:⚡ Possible free electricity (96%)
-DESCRIPTION:Forecast only (peak chance 96%). This updates as the forecast c
+SUMMARY:⚡ Possible free electricity (98%)
+DESCRIPTION:Forecast only (peak chance 98%). This updates as the forecast c
  hanges\, and becomes confirmed or disappears once EDF publish their prices
   (usually around midday the day before). https://powerperkspredictor.app
 STATUS:TENTATIVE
