@@ -5,12 +5,12 @@
       "uid": "294f57479685d99d",
       "status": "possible",
       "source": "forecast",
-      "start": "2026-12-25T23:00:00Z",
+      "start": "2026-12-26T00:00:00Z",
       "end": "2026-12-26T16:00:00Z",
       "peak": 0.98,
       "created": "2026-12-22T01:08:34Z",
-      "updated": "2026-12-23T16:11:27Z",
-      "sequence": 5,
+      "updated": "2026-12-24T02:07:57Z",
+      "sequence": 6,
       "notified": [
         "heads_up"
       ]
@@ -19,12 +19,26 @@
       "uid": "8a000568e492573e",
       "status": "possible",
       "source": "forecast",
-      "start": "2026-12-26T22:00:00Z",
+      "start": "2026-12-27T11:00:00Z",
       "end": "2026-12-27T16:00:00Z",
-      "peak": 0.85,
+      "peak": 0.74,
       "created": "2026-12-23T01:54:32Z",
-      "updated": "2026-12-23T21:45:39Z",
-      "sequence": 6,
+      "updated": "2026-12-24T02:07:57Z",
+      "sequence": 7,
+      "notified": [
+        "heads_up"
+      ]
+    },
+    {
+      "uid": "d198d5c36f08f369",
+      "status": "possible",
+      "source": "forecast",
+      "start": "2026-12-27T22:00:00Z",
+      "end": "2026-12-28T00:00:00Z",
+      "peak": 0.96,
+      "created": "2026-12-24T02:07:57Z",
+      "updated": "2026-12-24T02:07:57Z",
+      "sequence": 0,
       "notified": [
         "heads_up"
       ]
