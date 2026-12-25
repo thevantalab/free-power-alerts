@@ -6,11 +6,11 @@
       "status": "possible",
       "source": "forecast",
       "start": "2026-12-26T00:00:00Z",
-      "end": "2026-12-26T16:00:00Z",
-      "peak": 0.98,
+      "end": "2026-12-26T15:00:00Z",
+      "peak": 0.97,
       "created": "2026-12-22T01:08:34Z",
-      "updated": "2026-12-24T21:50:35Z",
-      "sequence": 10,
+      "updated": "2026-12-25T02:01:43Z",
+      "sequence": 11,
       "notified": [
         "heads_up"
       ]
@@ -21,10 +21,10 @@
       "source": "forecast",
       "start": "2026-12-27T23:00:00Z",
       "end": "2026-12-28T00:00:00Z",
-      "peak": 0.9,
+      "peak": 0.89,
       "created": "2026-12-24T02:07:57Z",
-      "updated": "2026-12-24T21:50:35Z",
-      "sequence": 3,
+      "updated": "2026-12-25T02:01:43Z",
+      "sequence": 4,
       "notified": [
         "heads_up"
       ]
