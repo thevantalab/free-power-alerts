@@ -3,28 +3,44 @@
   "events": [
     {
       "uid": "91e9fc54f704170b",
-      "status": "possible",
-      "source": "forecast",
-      "start": "2026-12-27T00:00:00Z",
-      "end": "2026-12-27T08:00:00Z",
-      "peak": 0.97,
+      "status": "confirmed",
+      "source": "edf",
+      "start": "2026-12-26T23:00:00Z",
+      "end": "2026-12-27T06:00:00Z",
+      "peak": 1.0,
       "created": "2026-12-25T21:50:43Z",
-      "updated": "2026-12-26T08:13:56Z",
-      "sequence": 2,
+      "updated": "2026-12-26T15:27:13Z",
+      "sequence": 3,
       "notified": [
-        "heads_up"
+        "heads_up",
+        "confirmed"
       ]
     },
     {
       "uid": "d198d5c36f08f369",
+      "status": "confirmed",
+      "source": "edf",
+      "start": "2026-12-27T22:00:00Z",
+      "end": "2026-12-27T23:00:00Z",
+      "peak": 1.0,
+      "created": "2026-12-24T02:07:57Z",
+      "updated": "2026-12-26T15:27:13Z",
+      "sequence": 10,
+      "notified": [
+        "heads_up",
+        "confirmed"
+      ]
+    },
+    {
+      "uid": "753d10b2aeafbcf4",
       "status": "possible",
       "source": "forecast",
-      "start": "2026-12-27T22:00:00Z",
+      "start": "2026-12-27T23:00:00Z",
       "end": "2026-12-28T00:00:00Z",
-      "peak": 0.98,
-      "created": "2026-12-24T02:07:57Z",
-      "updated": "2026-12-26T08:13:56Z",
-      "sequence": 9,
+      "peak": 0.97,
+      "created": "2026-12-26T15:27:13Z",
+      "updated": "2026-12-26T15:27:13Z",
+      "sequence": 0,
       "notified": [
         "heads_up"
       ]
