@@ -37,10 +37,10 @@
       "source": "forecast",
       "start": "2026-12-27T23:00:00Z",
       "end": "2026-12-28T00:00:00Z",
-      "peak": 0.97,
+      "peak": 0.98,
       "created": "2026-12-26T15:27:13Z",
-      "updated": "2026-12-26T15:27:13Z",
-      "sequence": 0,
+      "updated": "2026-12-26T23:16:31Z",
+      "sequence": 1,
       "notified": [
         "heads_up"
       ]
