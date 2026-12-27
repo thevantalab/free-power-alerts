@@ -29,7 +29,8 @@
       "notified": [
         "heads_up",
         "confirmed",
-        "changed"
+        "changed",
+        "reminder"
       ]
     }
   ],
