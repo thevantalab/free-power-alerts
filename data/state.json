@@ -21,14 +21,15 @@
       "status": "confirmed",
       "source": "edf",
       "start": "2026-12-27T22:00:00Z",
-      "end": "2026-12-27T23:00:00Z",
+      "end": "2026-12-28T06:00:00Z",
       "peak": 1.0,
       "created": "2026-12-24T02:07:57Z",
-      "updated": "2026-12-26T15:27:13Z",
-      "sequence": 10,
+      "updated": "2026-12-27T17:13:35Z",
+      "sequence": 11,
       "notified": [
         "heads_up",
-        "confirmed"
+        "confirmed",
+        "changed"
       ]
     }
   ],
