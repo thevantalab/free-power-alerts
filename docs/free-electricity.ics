@@ -39,4 +39,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://powerperkspredictor.app
 END:VEVENT
+BEGIN:VEVENT
+UID:2dd727561ac94cfc@free-power-alerts
+DTSTAMP:20261229T115406Z
+LAST-MODIFIED:20261229T115406Z
+SEQUENCE:0
+DTSTART:20261229T230000Z
+DTEND:20261230T060000Z
+SUMMARY:⚡ Free electricity
+DESCRIPTION:EDF's FreePhase prices are 0p for this window. Power Perks have
+  matched these windows\; EDF's text is the official confirmation. https://
+ powerperkspredictor.app
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://powerperkspredictor.app
+END:VEVENT
 END:VCALENDAR
